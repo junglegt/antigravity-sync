@@ -1,0 +1,5 @@
+{
+  "name": "chinese-language",
+  "displayName": "简体中文全局规则",
+  "description": "全局规则插件：要求 AI 助手默认始终使用简体中文进行回复与解释。"
+}

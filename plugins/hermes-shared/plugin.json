@@ -1,0 +1,6 @@
+{
+  "name": "hermes-shared",
+  "displayName": "Hermes 跨平台共享配置",
+  "version": "1.0.0",
+  "description": "Windows 与 macOS 共享的工作身份规则、学习模式规则与 10 个跨平台通用 Skills。"
+}
