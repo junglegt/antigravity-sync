@@ -25,7 +25,7 @@
 
 ```powershell
 cd C:\Users\win\.gemini\antigravity-sync
-git remote add origin https://github.com/<你的用户名>/antigravity-sync.git
+git remote add origin https://github.com/junglegt/antigravity-sync.git
 git -c http.proxy=http://127.0.0.1:15236 -c https.proxy=http://127.0.0.1:15236 push -u origin main
 ```
 
@@ -33,7 +33,7 @@ git -c http.proxy=http://127.0.0.1:15236 -c https.proxy=http://127.0.0.1:15236 p
 在 Mac 终端执行以下两条命令（若当前未设好 GitHub 代理可先开启代理）：
 
 ```bash
-git clone https://github.com/<你的用户名>/antigravity-sync.git ~/.gemini/antigravity-sync
+git clone https://github.com/junglegt/antigravity-sync.git ~/.gemini/antigravity-sync
 bash ~/.gemini/antigravity-sync/scripts/setup-mac.sh
 ```
 
