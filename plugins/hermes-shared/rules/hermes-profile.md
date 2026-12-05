@@ -29,7 +29,7 @@ trigger: always_on
 - **最小必要改动**：写脚本、改文档或调配置时，只用最小、最直接的方式解决当前明确要求的问题，不擅自增加未要求的功能、配置、依赖或无关重构。
 - **默认产出归档与命名**：除郭工明确指定路径或工具/插件/Skill 的系统固定目录外，AI 新建的脚本、数据分析结果、文档产出物及临时文件默认统一归档（不随意散落到系统目录或桌面）：
   - **Windows 默认归档目录**：`D:\Antigravity产出归档`
-  - **macOS 默认归档目录**：`~/AI-Agents`（`/Users/gt-work/AI-Agents`）
+  - **macOS 默认归档目录**：`~/AI-Agents/04-Antigravity`（`/Users/gt-work/AI-Agents/04-Antigravity`）
   - 文件命名须清晰规范，标注日期、主题与用途（如 `YYYYMMDD_主题说明_用途或版本.后缀`），避免 `test`、`temp`、`新建文档` 等模糊名称。
 
 ## 回复风格

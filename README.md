@@ -7,7 +7,7 @@
 ### 1. 纳入同步的内容（本仓库 `plugins/`）
 - `plugins/chinese-language/`：全局简体中文交流规则（`AGENTS.md`）。
 - `plugins/hermes-shared/`：
-  - 通用规则：`hermes-profile.md`（郭工工作定位与行为准则，Windows 默认归档 `D:\Antigravity产出归档`，macOS 默认归档 `~/AI-Agents`）、`hermes-student-profile.md`（学习与讲题模式）。
+  - 通用规则：`hermes-profile.md`（郭工工作定位与行为准则，Windows 默认归档 `D:\Antigravity产出归档`，macOS 默认归档 `~/AI-Agents/04-Antigravity`）、`hermes-student-profile.md`（学习与讲题模式）。
   - 19 个跨平台通用 Skills：`arxiv`、`audit-response-statement`、`blocked-page-recovery`、`chemical-material-procurement-summary`、`docx`、`fracturing-monitoring-review`、`hermes-cross-machine-migration`、`home-av-selection`、`home-wifi-mesh-planning`、`local-agent-inventory`、`local-knowledge-base-prep`、`obsidian`、`overseas-account-verification`、`pdf`、`powerpoint`、`purchase-advisory`、`textbook-exercise-solutions`、`thesis-progress-deck`、`xlsx`。
 
 ### 2. 不纳入本仓库的内容
